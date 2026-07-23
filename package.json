@@ -5,7 +5,8 @@
   "type": "commonjs",
   "scripts": {
     "build": "tsc -p tsconfig.json",
-    "test": "npm run build && node --test dist/**/*.test.js"
+    "test": "npm run build && node --test dist/**/*.test.js",
+    "dev": "nodemon --watch src --exec ts-node src/main.ts"
   },
   "dependencies": {
     "express": "^4.21.2",
@@ -14,6 +15,8 @@
   "devDependencies": {
     "@types/express": "^5.0.1",
     "@types/node": "^24.1.0",
+    "nodemon": "^3.1.14",
+    "ts-node": "^10.9.2",
     "typescript": "^5.8.3"
   }
 }
